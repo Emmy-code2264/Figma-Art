@@ -332,10 +332,10 @@ h2 {
   margin: 40px 0;
   padding: 50px;
   transition: transform 0.3s ease;
-  opacity: 0.4;
 }
 .backimg:hover {
   transform: scale(1.1);
+  opacity: 0.9;
 }
 
 @media screen and (max-width: 768px) {
