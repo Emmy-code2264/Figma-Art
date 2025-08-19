@@ -333,10 +333,58 @@ h2 {
   padding: 50px;
   transition: transform 0.3s ease;
 }
-.backimg:hover {
+/* .backimg:hover {
   transform: scale(1.1);
   opacity: 0.9;
+} */
+
+.img-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  padding: 80px 0;
 }
+
+.img-content h2 {
+  font-size: 25px;
+  line-height: 40px;
+  letter-spacing: 0%;
+  font-weight: 700;
+}
+
+.numbers2 {
+  display: flex;
+  gap: 20px;
+  align-items: flex-end;
+  flex-direction: column;
+  color: #fff;
+  padding: 0 1px;
+}
+
+.numbers2 span {
+  font-size: 12px;
+  color: rgba(196, 196, 196, 1);
+  margin: 0 5px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+  line-height: 20px;
+  letter-spacing: 0%;
+  font-weight: 400;
+}
+
+.numbers2 span:hover {
+  color: #e6c0ac;
+}
+
+.numbers2 span.active {
+  font-weight: bold;
+  font-size: 30px;
+  color: rgba(248, 249, 250, 1);
+}
+
+
 
 @media screen and (max-width: 768px) {
   html {
